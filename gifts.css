@@ -1,0 +1,47 @@
+
+
+.top-loadinng {
+  position: relative;
+   margin-top: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  z-index: 10;
+  
+  width: 100%;
+  
+}
+
+.top-loadinng h2 {
+  font-size: 1.3em;
+  
+  margin-bottom: 6px;
+  color: rgb(246, 245, 245);
+  
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; text-shadow: 0 0 15px rgb(0, 195, 255); }
+  50% { opacity: 0.5; text-shadow: 0 0 25px rgb(0, 255, 234); }
+}
+
+.loading-bare {
+  width: 100%;
+  height: 10px;
+  background: #222;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progresse {
+  width: 0;
+  height: 100%;
+  background: rgb(255, 251, 1);
+  animation: load 3s forwards;
+}
+
+@keyframes load {
+  0% { width: 0; }
+  100% { width: 80%; }
+}
